@@ -1,0 +1,33 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f5efff;
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    color: #7542a8;
+}
+
+h2 {
+    color: #59347d;
+}
+
+.dashboard {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    width: 180px;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px #ddd;
+}
+
+.card h3 {
+    color: #7542a8;
+}
